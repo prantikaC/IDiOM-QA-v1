@@ -78,6 +78,7 @@ def main():
              "pdf": "pdfs/csir/CSIR-HRDG_Fellowship_09_12_2021.pdf", "issue_date": "2021-12-09", "n_pages": 1}}
     EXTRA_PDF = RAG / "work_proposed/new_pdfs"
     spans = json.load(open(SPANS))["data"]
+    AUTO = json.load(open(V5 / "evidence_spans/evidence_spans_auto_hard_2026-12-18.json"))["data"]  # scripts/align_spans_hard.py
 
     def clean(qid):
         q = Q[qid]
@@ -86,10 +87,13 @@ def main():
         ev = []
         for e in q["evidence"]:
             sp = spans.get(src["qid"], {}).get(e["om"], {}).get("spans", []) if q["answerable"] else []
+            auto = AUTO.get(src["qid"], {}).get(e["om"]) if q["answerable"] and not sp else None
+            if auto:
+                sp = [dict(s, auto_aligned=True, **({"offsets_into": "ocr"} if auto["source"] == "ocr" else {})) for s in auto["spans"]]
             ev.append({"om": e["om"], "pdf": "docs/" + e["pdf"], "issue_date": e.get("issue_date") or None,
                        "pages": e.get("pages", []) if q["answerable"] else [],
                        "role": "gold" if q["answerable"] else "related",
-                       "spans": [{k: s[k] for k in ("text", "page", "start", "end") if k in s} for s in sp]})
+                       "spans": [{k: s[k] for k in ("text", "page", "start", "end", "auto_aligned", "offsets_into") if k in s} for s in sp]})
         mh = q.get("must_have")
         return {
             "qid": qid,

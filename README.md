@@ -7,8 +7,23 @@ Science (IACS) and Jadavpur University (JU). Many notices are near-identical tem
 the project, funding scheme or date, so an answer must come from the notice that applies to the question
 and its as-of date.
 
-**Explorer:** open `docs/index.html` (or the GitHub Pages site built from `docs/`) to browse every question
-with its gold answer, evidence spans and source PDF.
+## Explorer
+
+`docs/index.html` is a read-only browser for the benchmark: pick a question to see its as-of date, gold answer,
+labels and evidence spans next to the source notice, either as the original PDF (opened at the gold page) or as
+the transcription with the spans highlighted. It has search and filters but no editing and no system scores.
+
+The page needs the other files in `docs/`: `data.js` (questions, evidence and transcriptions) and `pdfs/` (the
+notices). Opening `index.html` on its own shows no questions and no PDFs. To use it:
+
+- **Online:** https://prantikac.github.io/IDiOM-QA-v1/ (served from `docs/`).
+- **Locally:** clone the repository or download it as a ZIP, keep the folder structure, and open
+  `docs/index.html` in a browser. If your browser does not show PDFs from local files, serve the folder instead:
+
+      cd docs && python -m http.server 8000      # then open http://localhost:8000
+
+The Transcription tab works without the PDFs. Use the arrow keys (or the prev/next buttons) to move between
+questions; "open ↗" opens the current PDF in a new tab.
 
 ## The questions
 
@@ -45,9 +60,11 @@ Fields:
 | `bodies` | Issuing bodies of the evidence notices |
 | `evidence` | Gold notices with `pdf`, `issue_date`, gold `pages` and quoted `spans`. For unanswerable items these are related notices (`role: related`), not evidence. |
 
-Quoted spans are given for 416 of the 549 answerable items. The others, mostly the later-added hard questions
-and their translations, have notice- and page-level evidence only. Span `start`/`end` are character offsets
-into the transcription in `data/documents/transcripts/`.
+Quoted spans are given for 548 of the 549 answerable items (all except BL-05, a corpus-level question about
+bilingual practice). Spans of the later-added questions and their translations were aligned automatically
+(gold-answer facts matched to sentences on the gold pages) and carry `"auto_aligned": true`; they may include some
+surrounding context. Span `start`/`end` are character offsets into the transcription in `data/documents/transcripts/`
+(for NQ-16's extra notice, into its OCR text, marked `"offsets_into": "ocr"`).
 
 ## Documents
 
