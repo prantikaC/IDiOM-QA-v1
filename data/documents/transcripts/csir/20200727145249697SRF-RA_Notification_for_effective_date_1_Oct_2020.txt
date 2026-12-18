@@ -1,0 +1,36 @@
+---
+issue_date: 2020-05-05
+institute: CSIR
+superseded: 0
+---
+
+--- PAGE 1 ---
+Human Resource Development Group
+Council of Scientific & Industrial Research
+
+5th May 2020
+
+NOTIFICATION
+
+Subject: Issue of Award letter for SRF-Direct and RA
+
+The selection process of SRF-Direct and RA has already begun based on the application received against Advt. No. 2019/I for the year 2019-20.
+
+The selection process of the following subject areas has been completed and the list of the selected candidates published on CSIR-HRDG website. No award letter however has been issued.
+
+| Sno | Subject Area | Result published |
+| --- | -------------- | ---------------- |
+| 1   | Organic Chemistry (CHEM/21) | 27/12/2019 |
+| 2   | Inorganic and Analytical Chemistry (CHEM/22) | 27/12/2019 |
+| 3   | Physical Chemistry (CHEM/23) | 04/01/2020 |
+| 4   | Material Chemistry (CHEM/24) | 14/01/2020 |
+| 5   | Mathematical Sciences (MATH/51) | 14/01/2020 |
+| 6   | Agro-, Bio-, Physico-, Chemico-, Food-, Leather & Textile Technology (ENG/42) | 09/03/2020 |
+
+The selection process for the remaining 13 subject areas got delayed due to COVID19 lockdown. They are now being planned during June-August 2020.
+
+The award letters with respect to all selected candidates are expected to be issued during August/September 2020 with effective date of fellowship as 1st October 2020.
+
+(NB Bhoi)
+Chief Scientist
+CSIR-HRDG

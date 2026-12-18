@@ -1,0 +1,43 @@
+---
+issue_date: 2025-05-08
+date_note: approximate: document is undated; date is the portal upload stamp in the file name
+institute: CSIR
+superseded: 0
+---
+
+--- PAGE 1 ---
+UGC-CSIR-DBT National Eligibility Test (NET) for Junior Research Fellowship and Lecturer-ship
+
+LIFE SCIENCES SYLLABUS
+
+1. Structure and Function of Biomolecules
+2. Cellular Organization
+3. Fundamental Processes
+4. Cell Communication and Cell Signaling
+5. Developmental Biology
+6. System Physiology – Plant
+7. System Physiology – Animal
+8. Inheritance Biology
+9. Evolution and Diversity of Life Forms
+10. Ecology and Behavioural Biology
+11. Bioinformatics and Computational Biology
+12. Biochemical Engineering and Industrial Biotechnology
+13. Advances in Biotechnology
+14. Methods in Biology
+
+Source URL: https://csirhrdg.res.in/
+
+--- PAGE 2 ---
+1. STRUCTURE AND FUNCTION OF BIOMOLECULES
+A. Structure of atoms, molecules and chemical bonds.
+B. Composition, structure and function of biomolecules (carbohydrates, lipids, proteins, nucleic acids and vitamins).
+C. Stabilizing interactions (van der Waals, electrostatic, hydrogen bonding, hydrophobic interaction, etc.).
+D. Principles of biophysical chemistry (pH, buffer, reaction kinetics, thermodynamics, colligative properties).
+E. Bioenergetics, glycolysis, oxidative phosphorylation, coupled reactions, group transfer, biological energy transducers.
+F. Principles of catalysis, enzymes and enzyme kinetics, enzyme regulation, mechanism of enzyme catalysis, isozymes
+G. Conformation of proteins (Ramachandran plot, secondary structure, domains, motif and folds).
+H. Conformation of nucleic acids (Structural characteristics of A, B and Z DNA; RNA conformation).
+I. Stability of proteins and nucleic acids.
+J. Metabolism of carbohydrates, lipids, amino acids, nucleotides and vitamins.
+
+Source URL: https://csirhrdg.res.in/

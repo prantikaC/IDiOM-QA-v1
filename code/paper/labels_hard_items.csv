@@ -1,0 +1,79 @@
+qid,info_need,reasoning,note
+NQ-33,Factoid,Enumerative,count RA ads per school and compare totals
+NQ-40,Factoid,Enumerative,list departments across notices
+NQ-41,Descriptive,Comparative,compare HRA across JRF notices
+NQ-43,Factoid,Enumerative,list distinct HRA rates
+NQ-01,Descriptive,Inferential,age check against two possible closing dates
+NQ-02,Factoid,Inferential,arrear computed from old and new rates
+NQ-03,Factoid,Inferential,apply the cut-off time to the asker's upload
+NQ-04,Factoid,Inferential,80% of 37 rounded up; batch limit
+NQ-05,Factoid,Inferential,apply relaxation rule to the asker's deadline
+NQ-06,Factoid,—,unanswerable
+NQ-07,Factoid,Inferential,sum of published and delayed subject areas
+NQ-08,Factoid,Inferential,apply NET exemption cut-off date
+NQ-09,Factoid,Inferential,apply eligibility date to the asker
+NQ-10,Factoid,Temporal,rate in force before the revision
+NQ-11,Factoid,—,unanswerable
+NQ-12,Descriptive,Temporal,interview mode and date across original and later notice
+NQ-14,Factoid,Enumerative,count shortlisted candidates
+NQ-15,Factoid,Direct Lookup,pay stated in the notice
+NQ-18,Factoid,Inferential,find project and apply age limit
+NQ-19,Descriptive,Inferential,find project and apply eligibility
+NQ-20,Factoid,Inferential,date difference in the calendar
+NQ-21,Factoid,Comparative,grade-submission window across two semesters
+NQ-22,Descriptive,Inferential,find opening and apply age relaxation
+NQ-23,Factoid,Temporal,rescheduled interview
+NQ-24,Procedural,Direct Lookup,verification steps
+NQ-26,Factoid,Conditional selection,which clause applies when VC and Pro-VC absent
+NQ-27,Factoid,Inferential,sum of fees
+NQ-28,Factoid,Cross-reference,person common to two office orders
+NQ-29,Factoid,Inferential,basic pay from HRA-inclusive amount
+NQ-30,Factoid,Comparative,compare two internships
+NQ-31,Factoid,Inferential,apply eligibility criteria
+NQ-32,Factoid,Conditional selection,select openings matching the profile
+NQ-34,Descriptive,Direct Lookup,describe the ISRO-funded opening
+NQ-35,Factoid,Enumerative,count posts across notices
+NQ-36,Factoid,Cross-reference,link one PI across funders
+NQ-37,Factoid,Direct Lookup,co-investigator named in one notice
+NQ-38,Factoid,Enumerative,list funders across institutions
+NQ-39,Factoid,Comparative,compare interview venues
+NQ-16,Factoid,Comparative,compare validity extensions of two batches
+B2-01,Factoid,Inferential,washing allowance computed from DA rule
+B2-02,Factoid,Inferential,DR amount with rounding
+B2-03,Factoid,Inferential,compare marks with category minimums
+B2-04,Factoid,Conditional selection,which APAR years count for the vacancy year
+B2-05,Procedural,Direct Lookup,property return rule and deadline
+B2-06,Factoid,Inferential,annual rent against the PAN threshold
+B2-09,Factoid,Inferential,sum of fees at admission
+B2-11,Factoid,Inferential,age check
+B2-12,Factoid,Comparative,compare monthly pay of two posts
+B2-13,Factoid,Inferential,apply eligibility criteria
+B2-14,Factoid,Conditional selection,which post fits the qualification
+B2-15,Factoid,Direct Lookup,fellowship amount and payment rule
+B2-16,Factoid,Comparative,compare pay per class vs per hour
+B2-17,Factoid,Inferential,third-year pay with HRA
+B2-18,Factoid,Conditional selection,which of two posts fits the profile
+B2-19,Factoid,Inferential,deadline and eligibility check
+B3-01,Factoid,Conditional selection,which of two posts fits the profile
+B3-02,Factoid,Conditional selection,open posts matching the profile
+B3-03,Descriptive,Conditional selection,RA post matching the profile
+B3-04,Factoid,Conditional selection,RA posts matching the profile
+B3-05,Descriptive,Direct Lookup,describe the matching JRF
+B3-06,Factoid,Conditional selection,open JRF not needing GATE
+B3-07,Descriptive,Direct Lookup,describe the matching post
+B3-08,Factoid,Enumerative,check all Physics posts against the profile
+B3-09,Descriptive,Conditional selection,open internship matching the degree
+B4-01,Factoid,Inferential,total fellowship over the term
+B4-02,Factoid,Inferential,total fellowship over JRF and SRF periods
+B4-03,Factoid,Temporal,transfer effective date
+B4-04,Factoid,Temporal,no qualifying notice after 2020
+B4-05,Factoid,Enumerative,list hybrid interviews
+B4-06,Factoid,Enumerative,list consolidated-pay posts and the highest
+B4-07,Factoid,Comparative,compare pay with different HRA rates
+B4-08,Factoid,Temporal,which post was re-advertised and when
+B5-01,Descriptive,Cross-reference,two notices with the same number
+B5-02,Procedural,Direct Lookup,which form to use
+B5-03,Procedural,Direct Lookup,what to report for unspent balance
+BL-03,Descriptive,Direct Lookup,reason for the delay
+BL-04,Factoid,Direct Lookup,DR rate
+BL-05,Factoid,Comparative,compare bilingual practice across bodies

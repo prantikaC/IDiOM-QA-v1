@@ -1,0 +1,35 @@
+---
+issue_date: 
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Indian Association for the Cultivation of Science
+(Deemed to be University under de novo Category)
+Academic Calendar
+Autumn Semester- 2025
+
+| Event | Date (Tentative) |
+|-------|------------------|
+| Admission to UG/PG programs, course registration, option for PG elective courses (DSE/GE) and selection of BS-MS/MS project supervisors for PG elective courses (DSE/GE) and selection of Master’s project supervisors | within July 25, 2025 |
+| Orientation/Commencement of classes | July 31, 2025 |
+| Last date of adding/dropping a course | August 08, 2025 |
+| Fresher’s Welcome | TBA |
+| Notice for submission of courses for Spring semester, 2026 | August 22, 2025 |
+| Notice for mid-semester examination | September 01, 2025 |
+| Last date of submission of mid-semester question papers | September 10, 2025 |
+| Mid-semester examination | September 15 - September 23, 2025 |
+| Autumn Break | September 29 – October 03, 2025 |
+| Advertisement for PhD admission for Spring 2026 | October 16, 2025 |
+| Notice for end-semester examination | November 03, 2025 |
+| Last date of Course Registration for Spring Semester, 2026 | November 7, 2025 |
+| Class ending for the semester | November 14, 2025 |
+| Preparatory break for end-semester examination | November 15 – November 19, 2025 |
+| Last date of submission of end-semester question papers | November 16, 2025 |
+| End-semester examination (Theory courses) | November 20 – November 28, 2025 |
+| Seminar/project/Lab evaluation/RAC/Comprehensive examination | December 01 – December 05, 2025 |
+| Interview date for PhD admission Spring 2026 | December 08 – December 12, 2025 |
+| Publication of PhD admission result for Spring Semester, 2026 | December 17, 2025 |
+| Last date for grade submission | December 12, 2025 |
+| Declaration of results | December 18, 2025 |

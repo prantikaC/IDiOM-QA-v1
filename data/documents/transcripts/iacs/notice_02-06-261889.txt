@@ -1,0 +1,34 @@
+---
+issue_date:
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Indian Association for the Cultivation of Science
+(Deemed to be University under de novo Category)
+Academic Calendar for Autumn Semester- 2026
+
+| Event | Date (Tentative) |
+| --- | --- |
+| Reporting | July 20, 2026 |
+| Commencement of classes | July 21, 2026 |
+| Last date of adding/dropping a course | July 30, 2026 |
+| Notice for mid-semester examination | September 01, 2026 |
+| Last date of submission of mid-semester question papers | September 08, 2026 |
+| Mid-semester examination | September 14 - 22, 2026 |
+| Course registration for Spring Semester, 2027 | October 5 – 9, 2026 |
+| Autumn Break | October 17 -25, 2026 |
+| Notice for end-semester examination | November 02, 2026 |
+| Last date for submission of end-semester question papers | November 09, 2026 |
+| Classes ending for the Autumn semester 2026 | November 12, 2026 |
+| Preparatory break for end-semester examination | November 13 -15, 2026 |
+| End-semester examination (Theory courses) | November 16 -27, 2026 |
+| Seminar/Project/Lab evaluation | November 30 - December 03, 2026 |
+| Interview date for PhD admission for Spring semester 2027 | December 07 – 11, 2026 |
+| Last date for grade submission | December 07, 2026 |
+| Declaration of results | December 14, 2026 |
+| Publication of PhD admission result for Autumn Semester, 2026 | December 15, 2026 |
+| Semester break (UG) | December 16, 2026 – January 3, 2027 |
+| Reporting for Spring semester 2027 | January 4, 2027 |
+| Commencement of classes for Spring semester 2027 | January 5, 2027 |

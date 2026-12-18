@@ -1,0 +1,19 @@
+---
+issue_date:
+date_note: undated list; advertisement dated 25.01.2022, interviews on 2022-03-17
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+List of shortlisted Candidates after Level II Screening (Written Test), called for Interview on March 17, 2022 at M N Saha Meeting Room at IACS for the post of Registrar in response to Advt. No 1.2/DA/020 dated 25.01.2022.
+
+| Roll No. | Time |
+| --- | --- |
+| 1.2/DA/020/01 | 10.00 am |
+| 1.2/DA/020/07 | 10.00 am |
+| 1.2/DA/020/11 | 10.30 am |
+| 1.2/DA/020/21 | 10.30 am |
+| 1.2/DA/020/29 | 11.00 am |
+| 1.2/DA/020/31 | 11.00 am |
+| 1.2/DA/020/39 | 11.00 am |

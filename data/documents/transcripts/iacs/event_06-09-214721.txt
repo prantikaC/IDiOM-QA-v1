@@ -1,0 +1,32 @@
+---
+issue_date: 
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Indian Association for the Cultivation of Science
+(Deemed to be University under de novo Category)
+Academic Calendar
+Spring Semester-2020
+| Event | Date |
+| Reporting for the Semester/Course registration | January 03, 2020 |
+| Commencement of classes | January 06, 2020 |
+| Last date of adding/dropping a course | January 16, 2020 |
+| Annual Sports | January 17, 2020 |
+| Notice for mid-semester examination | February 06, 2020 |
+| Last date of submission of mid-semester question papers | February 12, 2020 |
+| Mid-semester examination | February 24-29, 2020 |
+| National Science Day Celebration | February 28, 2020 |
+| Students' Annual Cultural Program | March 20, 2020 |
+| Notice for end-semester examination | April 14, 2020 |
+| Class ending for the semester | April 17, 2020 |
+| Preparatory break for end-semester examination | April 18-26, 2020 |
+| Last date of submission of end-semester question papers | April 20, 2020 |
+| End-semester examination (including lab for Master's and UG) | April 27-May 09, 2020 |
+| Seminar/project evaluation (Master's) | May 11-15, 2020 |
+| RAC, Comprehensive examination (PhD) | May 11-31, 2020 |
+| Last date of submission of end-semester grades | May 31, 2020 |
+| Declaration of results | Second week of June 2020 |
+| Option for elective courses/course registration and selection of Master's project supervisor (for Autumn-2020) | June 15-June 30, 2020 |
+| Summer break (UG), supplementary/make-up exams | May 10-July 10, 2020 |

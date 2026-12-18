@@ -1,0 +1,33 @@
+---
+issue_date: 2023-03-30
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Indian Association for the Cultivation of Science
+Jadavpur, Kolkata-700032
+
+Advt No. DG/SCS/021
+Date: 30/03/2023
+
+Applications are invited for the post of a Research Associate -2 (RA-2) to work in the area of Theoretical Understanding of Photochemical Phenomena in Biological Systems at School of Chemical Sciences IACS, Jadavpur, Kolkata- 700032.
+
+Essential Qualifications:
+Candidates should have a Ph.D in Chemical Sciences and two years Postdoctoral experience in the area of computational chemistry with consistently good academic records.
+Candidates with expertise in Excited State Quantum Chemical Calculations, Classical MD Simulations, Hybrid QM/MM methods are strongly encouraged to apply.
+
+Research Area: Theoretical Understanding of Photochemical Phenomena in Biological Systems
+
+Fellowship: As per Rules of IACS
+
+Application close Date: 14/04/2023, 5.00 PM. (Two weeks from the date of publication on the IACS website)
+
+Remarks: Shortlisted candidates will be informed via email.
+
+Interview: Online interview process of the shortlisted candidates will be held on XX/04/2023.
+Email intimation would be sent to applicants prior to the date of interview.
+
+Duration: This post is purely temporary for one year.
+
+Interested candidates with the above qualification and experience are requested to apply with updated CV by emailing it to Prof. Debashree Ghosh (pcdg@iacs.res.in).

@@ -1,0 +1,15 @@
+---
+issue_date: 
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Dear Colleagues,
+
+I am pleased to inform that Professor Debashree Ghosh in the School of Chemical Sciences, IACS has been awarded the Walter Kohn Prize 2022 by ICTP Trieste. The citation reads "The 2022 Walter Kohn prize is awarded to Dr. Debashree Ghosh for her pathbreaking work in developing novel quantum chemical tools for materials design and the study of biological function. Combining techniques from physics, chemistry and biology, her work has made important advances in our understanding of strongly correlated materials and complex biological systems".
+
+Heartiest Congratulations to Professor Ghosh!
+
+Tapas Chakraborty
+Director

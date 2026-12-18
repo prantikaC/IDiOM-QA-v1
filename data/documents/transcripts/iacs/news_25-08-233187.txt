@@ -1,0 +1,26 @@
+---
+issue_date: 
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Table 1: List of indian Researchers in Standford List (Single Year)
+Show 50 entries Search:
+Author Name | Affiliation | Rank |
+Pradhan, Narayan | Indian Association for the Cultivation of Science | 5198 |
+Jana, Nikhil R. | Indian Association for the Cultivation of Science | 12022 |
+Ghosh, Aswini | Indian Association for the Cultivation of Science | 25903 |
+Bhaumik, Asim | Indian Association for the Cultivation of Science | 47934 |
+Ranu, Brindaban C. | Indian Association for the Cultivation of Science | 56301 |
+Patra, Amitava | Indian Association for the Cultivation of Science | 71165 |
+Datta, Ayan | Indian Association for the Cultivation of Science | 81778 |
+Bhattacharya, Santanu | Indian Association for the Cultivation of Science | 89179 |
+Dey, Abhishek | Indian Association for the Cultivation of Science | 103345 |
+Dastidar, Parthasarathi | Indian Association for the Cultivation of Science | 114360 |
+Chakraborti, Asit K. | Indian Association for the Cultivation of Science | 126090 |
+Maitra, Urmimala | Indian Association for the Cultivation of Science | 141370 |
+Chakraborty, Sumanta | Indian Association for the Cultivation of Science | 172558 |
+Das, Arnab | Indian Association for the Cultivation of Science | 211517 |
+Das, Debajyoti | Indian Association for the Cultivation of Science | 305850 |
+Sengupta, K. | Indian Association for the Cultivation of Science | 311048 |

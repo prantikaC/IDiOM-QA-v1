@@ -1,0 +1,20 @@
+---
+issue_date: 2026-04-17
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+INDIAN ASSOCIATION FOR THE CULTIVATION OF SCIENCE
+A Deemed to be University under de novo category
+Jadavpur,Kolkata-700032
+Date:17-04-2026
+
+Corrigendum to Advertisement no. Acad/ PhD/Autumn Sem-2026 Date: 12.03.2026 regarding Admission notice for the PhD program for the academic year 2026-27 (Session starting from July 2026)
+
+Qualification and eligibility details of School of Applied and Interdisciplinary Sciences (SAIS)
+
+| Number of vacancies | Broad Research Area (Subject Code) | Essential Qualifications |
+|---------------------|------------------------------------|--------------------------|
+| 02                  | (i) Design and synthesis of small molecules and peptides including solid phase peptides synthesis and functional bioconjugates for therapeutic applications. (SAIS 14) | M.Sc. in Chemistry/Biology with CSIR- NET (JRF) or other fellowships or Integrated MS-PhD Fellowship of IACS etc. |
+|                     | (ii) Chemical Biology of Antimicrobial Resistance and Cancer. (SAIS 15) |

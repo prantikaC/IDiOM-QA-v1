@@ -1,0 +1,28 @@
+% Figure: 27B reader, % fully correct, eight RAG systems on the toughest question groups of the 580-question set.
+% Values: stats/tough_580_bars.csv (stats/fig_tough_580.py). Colours: categorical slots 1-8 in fixed order.
+\definecolor{s1}{HTML}{257DE0}\definecolor{s2}{HTML}{F47230}\definecolor{s3}{HTML}{00B894}\definecolor{s4}{HTML}{F2A600}
+\definecolor{s5}{HTML}{EE7FAC}\definecolor{s6}{HTML}{008A17}\definecolor{s7}{HTML}{6A4CE2}\definecolor{s8}{HTML}{EC4647}
+\begin{tikzpicture}
+\begin{axis}[
+  width=\textwidth, height=4.6cm, ybar=0.6pt, bar width=4.8pt,
+  ymin=0, ymax=100, ytick={0,25,50,75,100}, ylabel={\% fully correct}, ylabel style={font=\footnotesize},
+  symbolic x coords={All,5+ notices,$>$4 pages,Hindi,Bengali,Enumer.,Compar.,Multi-doc.,Infer.},
+  xtick=data, xticklabels={All\\(580),5+ notices\\(35),$>$4 pages\\(40),Hindi\\(40),Bengali\\(40),Enumerative\\(77),Comparative\\(42),Multi-doc.\\(260),Inferential\\(86)},
+  xticklabel style={font=\scriptsize, align=center}, yticklabel style={font=\scriptsize},
+  enlarge x limits=0.07, axis x line*=bottom, axis y line*=left, tick style={draw=none},
+  ymajorgrids, grid style={draw=black!12},
+  legend style={at={(0.5,1.02)}, anchor=south, legend columns=5, font=\scriptsize, draw=none, cells={anchor=west}, /tikz/every even column/.append style={column sep=4pt}},
+  legend image code/.code={\draw[#1, draw=none] (0cm,-0.08cm) rectangle (0.22cm,0.12cm);},
+]
+\addplot[fill=s1, draw=none] coordinates {(All,67.6) (5+ notices,42.9) ($>$4 pages,47.5) (Hindi,42.5) (Bengali,55.0) (Enumer.,48.1) (Compar.,50.0) (Multi-doc.,60.0) (Infer.,61.6)};
+\addplot[fill=s2, draw=none] coordinates {(All,65.3) (5+ notices,28.6) ($>$4 pages,37.5) (Hindi,42.5) (Bengali,60.0) (Enumer.,46.8) (Compar.,52.4) (Multi-doc.,56.2) (Infer.,58.1)};
+\addplot[fill=s3, draw=none] coordinates {(All,65.5) (5+ notices,37.1) ($>$4 pages,42.5) (Hindi,42.5) (Bengali,42.5) (Enumer.,44.2) (Compar.,50.0) (Multi-doc.,56.9) (Infer.,57.0)};
+\addplot[fill=s4, draw=none] coordinates {(All,66.0) (5+ notices,28.6) ($>$4 pages,37.5) (Hindi,37.5) (Bengali,67.5) (Enumer.,46.8) (Compar.,52.4) (Multi-doc.,55.8) (Infer.,60.5)};
+\addplot[fill=s5, draw=none] coordinates {(All,67.6) (5+ notices,37.1) ($>$4 pages,42.5) (Hindi,52.5) (Bengali,50.0) (Enumer.,53.2) (Compar.,59.5) (Multi-doc.,61.2) (Infer.,58.1)};
+\addplot[fill=s6, draw=none] coordinates {(All,64.7) (5+ notices,37.1) ($>$4 pages,45.0) (Hindi,50.0) (Bengali,55.0) (Enumer.,42.9) (Compar.,54.8) (Multi-doc.,55.0) (Infer.,60.5)};
+\addplot[fill=s7, draw=none] coordinates {(All,54.8) (5+ notices,11.4) ($>$4 pages,17.5) (Hindi,50.0) (Bengali,37.5) (Enumer.,32.5) (Compar.,57.1) (Multi-doc.,43.1) (Infer.,54.7)};
+\addplot[fill=s8, draw=none] coordinates {(All,45.5) (5+ notices,8.6) ($>$4 pages,12.5) (Hindi,42.5) (Bengali,45.0) (Enumer.,7.8) (Compar.,40.5) (Multi-doc.,23.8) (Infer.,50.0)};
+\addplot[only marks, mark=-, mark size=14pt, very thick, black, legend image code/.code={\draw[very thick, black] (0cm,0.02cm) -- (0.3cm,0.02cm);}] coordinates {(All,75.2) (5+ notices,65.7) ($>$4 pages,70.0) (Hindi,67.5) (Bengali,70.0) (Enumer.,71.4) (Compar.,69.0) (Multi-doc.,75.0) (Infer.,66.3)};
+\legend{Naive (text),Naive (image),ViDoRAG (text),ViDoRAG (image),HippoRAG 2 (text),HippoRAG 2 (image),Search-R1,VRAG-RL,Gold docs (best)}
+\end{axis}
+\end{tikzpicture}

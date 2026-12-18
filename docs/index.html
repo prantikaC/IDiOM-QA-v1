@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDiOM-QA 1.0 Explorer</title>
+<style>
+  :root { --ink:#191919; --muted:#666; --line:#e2e2e2; --bg:#fafafa; --accent:#257de0; --hl:#fff1b8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:#fff; }
+  header { padding:10px 16px; border-bottom:1px solid var(--line); display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; }
+  header span { color:var(--muted); font-size:13px; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; padding:8px 16px; border-bottom:1px solid var(--line); background:var(--bg); }
+  .filters input, .filters select { font:inherit; padding:4px 6px; border:1px solid #ccc; border-radius:4px; background:#fff; }
+  .filters input { width:260px; }
+  main { display:grid; grid-template-columns: 330px minmax(320px, 1fr) minmax(360px, 1.2fr); height:calc(100vh - 92px); }
+  #list { overflow:auto; border-right:1px solid var(--line); }
+  #list .item { padding:7px 12px; border-bottom:1px solid #f0f0f0; cursor:pointer; }
+  #list .item:hover { background:var(--bg); }
+  #list .item.sel { background:#e8f1fc; }
+  #list .qid { font-weight:600; font-size:12px; color:var(--muted); }
+  #list .q { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  #count { padding:6px 12px; color:var(--muted); font-size:12px; border-bottom:1px solid var(--line); }
+  #detail { overflow:auto; padding:14px 18px; border-right:1px solid var(--line); }
+  #detail h2 { font-size:15px; margin:0 0 6px; }
+  .tags span { display:inline-block; font-size:12px; padding:1px 7px; margin:0 4px 4px 0; border:1px solid var(--line); border-radius:10px; color:var(--muted); }
+  .label { font-size:12px; font-weight:600; color:var(--muted); text-transform:uppercase; letter-spacing:.03em; margin-top:12px; }
+  .gold { background:var(--bg); border-left:3px solid var(--accent); padding:6px 10px; white-space:pre-wrap; }
+  .ev { border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin:6px 0; }
+  .ev button { font:inherit; font-size:12px; margin:2px 4px 2px 0; padding:2px 7px; border:1px solid #ccc; border-radius:4px; background:#fff; cursor:pointer; }
+  .ev button.on { border-color:var(--accent); color:var(--accent); }
+  .span { font-size:13px; background:var(--hl); padding:2px 4px; margin:3px 0; }
+  #viewer { display:flex; flex-direction:column; }
+  #tabs { display:flex; gap:4px; padding:6px 8px; border-bottom:1px solid var(--line); align-items:center; }
+  #tabs button { font:inherit; font-size:13px; padding:3px 10px; border:1px solid #ccc; border-radius:4px; background:#fff; cursor:pointer; }
+  #tabs button.on { border-color:var(--accent); color:var(--accent); }
+  #tabs .om { color:var(--muted); font-size:12px; margin-left:6px; }
+  #pdf { flex:1; border:0; width:100%; }
+  #trans { flex:1; overflow:auto; padding:12px 16px; white-space:pre-wrap; font:13px/1.5 ui-monospace, Menlo, Consolas, monospace; display:none; }
+  mark { background:var(--hl); }
+  .empty { color:var(--muted); padding:20px; }
+</style>
+</head>
+<body>
+<header><h1>IDiOM-QA 1.0 Explorer</h1><span>580 questions over 268 institutional notices (UGC, CSIR, IACS, JU), with Hindi and Bengali versions of 40 questions</span></header>
+<div class="filters">
+  <input id="f-text" type="search" placeholder="Search question, answer or OM id">
+  <select id="f-lang"><option value="">All languages</option><option>english</option><option>hindi</option><option>bengali</option></select>
+  <select id="f-ans"><option value="">Answerable or not</option><option value="1">Answerable</option><option value="0">Unanswerable</option></select>
+  <select id="f-reason"><option value="">All reasoning types</option></select>
+  <select id="f-scope"><option value="">Any scope</option><option>Single-document</option><option>Multi-document</option></select>
+  <select id="f-need"><option value="">Any information need</option><option>Factoid</option><option>Descriptive</option><option>Procedural</option></select>
+  <select id="f-body"><option value="">All bodies</option><option>UGC</option><option>CSIR</option><option>IACS</option><option>JU</option></select>
+</div>
+<main>
+  <section><div id="count"></div><div id="list"></div></section>
+  <section id="detail"><div class="empty">Select a question.</div></section>
+  <section id="viewer">
+    <div id="tabs"><button id="t-pdf" class="on">PDF</button><button id="t-tr">Transcription</button><span class="om" id="cur-om"></span></div>
+    <iframe id="pdf" title="PDF"></iframe>
+    <div id="trans"></div>
+  </section>
+</main>
+<script src="data.js"></script>
+<script>
+const D = window.IDIOM, Q = D.questions;
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+[...new Set(Q.map(q => q.reasoning).filter(Boolean))].sort().forEach(r => $('f-reason').add(new Option(r, r)));
+let cur = null, curOm = null, curPage = 1, spansNow = [];
+function match(q) {
+  const t = $('f-text').value.trim().toLowerCase();
+  if (t && !(q.qid.toLowerCase().includes(t) || q.question.toLowerCase().includes(t) || (q.question_english||'').toLowerCase().includes(t)
+      || q.gold_answer.toLowerCase().includes(t) || q.evidence.some(e => e.om.toLowerCase().includes(t)))) return false;
+  if ($('f-lang').value && q.language !== $('f-lang').value) return false;
+  if ($('f-ans').value && String(+q.answerable) !== $('f-ans').value) return false;
+  if ($('f-reason').value && q.reasoning !== $('f-reason').value) return false;
+  if ($('f-scope').value && q.scope !== $('f-scope').value) return false;
+  if ($('f-need').value && q.info_need !== $('f-need').value) return false;
+  if ($('f-body').value && !q.bodies.includes($('f-body').value)) return false;
+  return true;
+}
+function renderList() {
+  const rows = Q.filter(match);
+  $('count').textContent = `${rows.length} of ${Q.length} questions`;
+  $('list').innerHTML = rows.map(q => `<div class="item${cur && cur.qid === q.qid ? ' sel' : ''}" data-q="${esc(q.qid)}">
+     <div class="qid">${esc(q.qid)} · ${esc(q.language)} · ${esc(q.date_asked)}</div><div class="q">${esc(q.question)}</div></div>`).join('');
+}
+function show(qid) {
+  cur = Q.find(q => q.qid === qid); renderList();
+  const q = cur, tags = [q.answerable ? 'answerable' : 'unanswerable', q.info_need, q.reasoning, q.scope, q.language, ...q.bodies].filter(Boolean);
+  $('detail').innerHTML = `<h2>${esc(q.qid)}</h2><div class="tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
+    <div class="label">Question (as of ${esc(q.date_asked)})</div><div>${esc(q.question)}</div>
+    ${q.question_english ? `<div class="label">English version (${esc(q.source_qid)})</div><div>${esc(q.question_english)}</div>` : ''}
+    <div class="label">Gold answer</div><div class="gold">${esc(q.gold_answer)}</div>
+    <div class="label">${q.answerable ? 'Evidence' : 'Related notices (not evidence)'}</div>
+    ${q.evidence.map((e, i) => `<div class="ev"><div><b>${esc(e.om)}</b> <span style="color:#666">${esc(e.issue_date || 'undated')}</span></div>
+       ${(e.pages.length ? e.pages : [1]).map(p => `<button data-ev="${i}" data-p="${p}">page ${p}</button>`).join('')}
+       ${e.spans.map(s => `<div class="span">${esc(s.text)}</div>`).join('')}</div>`).join('')}`;
+  if (q.evidence.length) open(q.evidence[0], (q.evidence[0].pages[0] || 1));
+}
+function open(e, p) {
+  curOm = e.om; curPage = p; spansNow = e.spans.map(s => s.text);
+  const d = D.docs[e.om];
+  $('pdf').src = `${d ? d.pdf : e.pdf.replace('docs/', '')}#page=${p}`;
+  $('cur-om').textContent = `${e.om}, page ${p}`;
+  document.querySelectorAll('.ev button').forEach(b => b.classList.toggle('on', b.dataset.p == p && cur.evidence[b.dataset.ev].om === e.om));
+  renderTrans();
+}
+function renderTrans() {
+  const t = D.transcripts[curOm];
+  if (!t) { $('trans').innerHTML = '<div class="empty">No transcription for this notice.</div>'; return; }
+  let h = esc(t);
+  spansNow.forEach(s => { const k = esc(s); if (k && h.includes(k)) h = h.split(k).join(`<mark>${k}</mark>`); });
+  $('trans').innerHTML = h;
+}
+function tab(pdf) {
+  $('t-pdf').classList.toggle('on', pdf); $('t-tr').classList.toggle('on', !pdf);
+  $('pdf').style.display = pdf ? '' : 'none'; $('trans').style.display = pdf ? 'none' : 'block';
+}
+$('list').addEventListener('click', ev => { const it = ev.target.closest('.item'); if (it) show(it.dataset.q); });
+$('detail').addEventListener('click', ev => { const b = ev.target.closest('button[data-ev]'); if (b) open(cur.evidence[b.dataset.ev], +b.dataset.p); });
+$('t-pdf').onclick = () => tab(true); $('t-tr').onclick = () => tab(false);
+document.querySelectorAll('.filters input, .filters select').forEach(el => el.addEventListener('input', renderList));
+renderList();
+const h = location.hash.slice(1); if (h && Q.some(q => q.qid === h)) show(h);
+</script>
+</body>
+</html>

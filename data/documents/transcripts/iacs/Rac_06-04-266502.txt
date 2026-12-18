@@ -1,0 +1,21 @@
+---
+issue_date: 2026-04-06
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+INDIAN ASSOCIATION FOR THE CULTIVATION OF SCIENCE
+A Deemed to be University under de novo category
+Jadavpur,Kolkata-700032
+Date:06-04-2026
+
+Corrigendum to Advertisement no. Acad/ PhD/Autumn Sem-2026 Date: 12.03.2026 regarding Admission notice for the PhD program for the academic year 2026-27 (Session starting from July 2026)
+
+Qualification and eligibility details of School of Mathematical and Computational Sciences (SMCS)
+
+| Serial no: | Number of vacancies. | Broad Research Area (Subject Code) | Essential Qualifications |
+| --- | --- | --- | --- |
+| 1 | 1 | Formal Methods in Artificial Intelligence (SMCS 02) | M.S./M.Tech. in Computer Science or a relevant area. National eligibility test (e.g. GATE/NET) qualified. Candidates should have UGC NET JRF fellowship or other external PhD funding. Outgoing IACS MS-PhD student with adequate criteria. |
+
+PhD Coordinator

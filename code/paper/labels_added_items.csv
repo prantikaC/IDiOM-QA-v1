@@ -1,0 +1,22 @@
+qid,info_need,reasoning,note
+H-01,Factoid,Inferential,mean of two date gaps computed across two notices (like the Aggregation items labelled Inferential/Factoid)
+H-02,Factoid,Enumerative,count of positions across notices
+H-03,Factoid,Enumerative,list of industry-funded advertisements (like C-028)
+H-04,Factoid,Temporal,cancellation one day before the scheduled date
+H-05,Factoid,Enumerative,list of sponsoring agencies across departments
+H-06,Factoid,Inferential,honorarium computed from the per-lecture rate
+H-07,Factoid,Direct Lookup,check one stated eligibility condition
+H-08,Descriptive,Direct Lookup,describe the advertised RESPOND position
+H-09,Factoid,Enumerative,list of funding agencies
+H-10,Factoid,Inferential,apply eligibility criteria to the asker's degree
+H-11,Descriptive,Comparative,compare salaries across funding agencies
+U-01,Procedural,—,recruitment procedure after resignation
+U-02,Factoid,—,which date the rule refers to
+U-03,Factoid,—,which budget head
+U-04,Factoid,—,who is responsible
+U-05,Procedural,—,sanction procedure when the amount changes
+U-06,Descriptive,—,whether funds can be reappropriated between heads
+U-07,Factoid,—,which authority
+U-08,Factoid,—,total amount
+U-09,Procedural,—,application procedure on re-advertisement
+U-10,Procedural,—,reconsideration procedure

@@ -1,0 +1,26 @@
+---
+issue_date:
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Sl No | Advertisement Number | Position
+1 | IACS/ADVT/P/02/1093 DT 14.09.23 | Finance & Accounts Officer
+2 | IACS/ADVT/P/02/1093 DT 14.09.23 | Secretary in the Director’s Secretariat
+3 | IACS/ADVT/P/05/1167 DT 10.10.23 | Assistant Registrar
+4 | IACS/ADVT/P/03 DT 20.08.19 | Office Superintendent
+5 | IACS/ADVT/P/03 DT 20.08.19 | Office Superintendent(F&A)
+6 | IACS/ADVT/P/05/1167 DT 10.10.23 | Assistant(F&A)
+7 | IACS/ADVT/P/05/1167 DT 10.10.23 | PA to Registrar
+8 | IACS/ADVT/P/05/1167 DT 10.10.23 | Upper Division Clerk
+9 | IACS/ADVT/P/01 DT 20.08.19 | Technical Superintendent
+10 | IACS/ADVT/P/03 DT 20.08.19 | Technical Superintendent
+11 | IACS/ADVT/P/05/1167 DT 10.10.23 | Technical Assistant B
+12 | IACS/ADVT/P/01 DT 20.08.19 | Junior Engineer(Electrical)
+13 | IACS/ADVT/P/03 DT 20.08.19 | Junior Engineer(Electrical)
+14 | IACS/ADVT/P/03 DT 20.08.19 | Senior Technician (Electrical)
+15 | IACS/ADVT/P/03 DT 20.08.19 | Senior Technician (Publication and Journal)
+List-2 of Shortlisted candidates for Written examination
+List-3 of Shortlisted candidates for Written examination
+List-4 of Shortlisted candidates for Written examination

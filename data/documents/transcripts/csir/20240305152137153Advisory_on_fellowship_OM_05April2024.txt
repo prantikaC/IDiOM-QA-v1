@@ -1,0 +1,45 @@
+---
+issue_date: 2024-03-05
+institute: CSIR
+superseded: 0
+---
+
+--- PAGE 1 ---
+CSIR - HUMAN RESOURCE DEVELOPMENT GROUP
+CSIR COMPLEX, LIBRARY AVENUE, PUSA, NEW DELHI – 110 012
+
+No. Advisory/2023-24/EMR I
+Date: 05-03-2024
+
+OFFICE MEMORANDUM
+
+It has been observed that many of the Research Fellows/Associates availing the CSIR Fellowship/Associateship have not been complying with the presently prevalent CSIR HRDG guidelines, resulting in rejections of their applications/termination of fellowships/associateships in some cases.
+
+For the sake of clarity and in order to rectify such issues, following is brought to the notice of all stakeholders:
+
+| PROCESSES | PROBLEMS | SOLUTIONS | TIMELINES |
+|-----------|----------|-----------|-----------|
+| NEW JOINING | The fellows submit joining reports containing dates prior to the effective date of the NET Certificate or the date of issue of NET certificate or the date of offer of SPM Jr./GATE/SRF Direct/RA. | ✓ The joining date can be the date of issue of NET certificate/Offer of SPM Jr./JRF GATE/SRF Direct/RA or the effective date of fellowship/associateship or actual date of joining, as the case may be, whichever is later. | As per the validity mentioned in the NET Certificate/Offer of SPM Jr./GATE/SRF Direct/RA offer letters |
+|            |          | ✓ For example, if the effective date of a NET certificate starts from 01-01-2024 and the date of issue of NET certificate is 15-03-2024, the fellow can join only on or after 15-03-2024. | |
+|            | The fellows submit incomplete joining reports. | ✓ It is necessary to submit following documents at the time of joining: ✓ Duly completed undertaking along with attestation form [containing Roll Number as mentioned in the NET Certificate and date of exam] ✓ Signatures of fellow, Research Supervisor and Head of the Department are mandatory, wherever required. ✓ Copy of NET Certificate/GATE /SRF Direct/RA/SPM Jr. offer letter ✓ Copy of Bank Passbook which must contain the name of the fellow, account number, name and branch of the bank and IFSC code |
+
+--- PAGE 2 ---
+|  |  | ✔ Copy of Aadhar card |
+|  |  | ✔ Copies of Educational Qualifications and Date of birth proof |
+|  |  | ✔ Any other documents as may be prompted by the portal |
+|  | Mismatch in joining dates | ✔ The date of joining mentioned on the New FMS portal and the date of joining mentioned in the attached joining undertaking must be one and the same. |
+|  | Incomplete or Incorrect data filling while submitting Joining report on the New FMS portal | ✔ All required fields must be filled up with correct details. |
+|  |  | ✔ All fields which contain asterisk mark must be filled up. |
+|  |  | ✔ Fields like Date of Birth, Date of Interview, Bank Account Number, IFSC Code, Name as per NET Certificate/SPM Jr./GATE/SRF Direct/RA Offer, Name of the Guide etc. must be carefully and correctly filled up. |
+| UPGRADATION AS SRF (NET/GATE)/SPM Sr./CONTINUATION AS JRF (NET/GATE)/SPM Jr. | Incomplete documents submission | ✔ If registered for PhD within 2 years, apply for upgradation with PhD Registration Certificate, 3-member Assessment Committee Report and Minimum Two years Annual Progress Report in the prescribed formats. |
+|  |  | ✔ If not registered for PhD within 2 years, apply for continuation with 3-member Assessment Committee and minimum Two years Annual Progress Report in the prescribed formats. |
+|  |  | ✔ At the end of third year continuation, if registered for PhD within third year, apply for upgradation with PhD Registration Certificate, 3-member Assessment Committee Report and Annual Progress Report in the prescribed formats. |
+|  |  | ✔ If not registered for PhD even at the end of third year and/or the work is not found satisfactory, fellowship stands terminated at the end of third year. |
+|  |  | ✔ Upgradation or continuation, as the case may be, is subject to recommendations of 3-member assessment committee. |
+|  |  | ✔ Candidates selected for the award of JRF-GATE are eligible for fellowship subject to getting registered/enrolled for PhD/Integrated PhD program. |
+|  | PhD registration certificate | ✔ The certificate should be in the prescribed format. |
+|  |  | ✔ It must contain the name of the fellow, the date of PhD registration and the PhD registration number. |
+|  |  | ✔ It must be on the letter-head of the Institute/College/University. |
+|  |  | ✔ The date of PhD registration should be the same in the Annual Progress Report as mentioned in the PhD Registration Certificate. |
+|  | NORMAL-Six months from the completion of yearly tenure |  |
+|  | ADDITIONAL -In addition to normal timelines of six months. six more months are allowed subject to submission of an undertaking by the concerned institution assuring that they would conduct the three-member assessment committee and submit the report |  |

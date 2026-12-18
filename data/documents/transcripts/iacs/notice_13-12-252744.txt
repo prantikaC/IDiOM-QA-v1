@@ -1,0 +1,35 @@
+---
+issue_date:
+institute: IACS
+superseded: 0
+---
+
+--- PAGE 1 ---
+Indian Association for the Cultivation of Science
+(Deemed to be University under de novo Category)
+Academic Calendar for Spring Semester- 2026
+
+| Event | Date (Tentative) |
+| --- | --- |
+| Commencement of classes | January 05, 2026 |
+| Last date of adding/dropping a course | January 12, 2026 |
+| Notice for mid-semester examination | February 09, 2026 |
+| Last date of submission of mid-semester question papers | February 18, 2026 |
+| Mid-semester examination | February 23 - March 03, 2026 |
+| Advertisement for Admission to Int. BS-MS and MS/Int. MS-Ph.D. and Ph.D. Program 2026 | March 9, 2026 |
+| Course Registration for Autumn Semester, 2026 | March 20, 2026 |
+| Students Annual Cultural program | TBA |
+| Option form: Students Projects for Autumn Semester, 2026 | April 03, 2026 |
+| Notice for end-semester examination | April 13, 2026 |
+| Class ending for the semester | April 24, 2026 |
+| Last date of submission of end-semester question papers | April 24, 2026 |
+| Preparatory break for end-semester examination | April 25 – April 28, 2026 |
+| End-semester examination (Theory courses) | April 29 – May 09, 2026 |
+| Seminar/Project/Lab evaluation | May 11 – May 15, 2026 |
+| Inform students about Project for Autumn Semester, 2026 | May 15, 2026 |
+| Interview date for PhD admission Autumn 2026 | May 18 – May 22, 2026 |
+| Last date for grade submission | May 18, 2026 |
+| RAC/Comprehensive examination (PhD) | May 18 – May 22, 2026 |
+| Declaration of results | May 25, 2026 |
+| Publication of PhD admission result for Autumn Semester, 2026 | May 25, 2026 |
+| Semester break (UG), supplementary/make-up exams (only for outgoing batches), admission | May 18 - July 17, 2026 |
