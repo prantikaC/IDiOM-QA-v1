@@ -21,7 +21,8 @@ SYSTEMS = ["naive_text", "naive_vision", "hybrid_text", "hybrid_vision", "graph_
            "search_r1_text", "vrag_vision", "closedbook_text", "oracle_text", "oracle_vision"]
 READERS = {"qwen3.5-2b": "2b", "qwen3.5-4b": "4b", "qwen3.5-9b": "9b", "qwen3.5-27b-fp8": "27b"}
 # Gold corrections made after the runs (the frozen run inputs are not edited; results were produced with the old value)
-DATE_FIXES = {"B2-04": "2018-04-02"}  # gold notice 3631171_Circular-DPCs is dated 2018-03-28; was 2018-03-01
+DATE_FIXES = {"B2-04": "2018-04-02"}
+LONG_FIXES = {"B4-05"}  # 5 gold pages; added from the v8 tabs and run with the 10-page budget  # gold notice 3631171_Circular-DPCs is dated 2018-03-28; was 2018-03-01
 RUNS = ["bm25", "bge_m3", "colqwen", "vidorag_hybrid", "graph_qwen3.5-27b-fp8"]
 BODY = {"ugc": "UGC", "csir": "CSIR", "iacs": "IACS", "ju": "JU"}
 
@@ -108,7 +109,7 @@ def main():
             "info_need": lab(q.get("answer_type")),
             "reasoning": lab(q.get("reasoning")) if q["answerable"] else None,
             "scope": lab(q.get("scope")) if q["answerable"] else None,
-            "long_evidence": (src["_batch"].startswith("batch0long")) and bool(q["answerable"]),
+            "long_evidence": (src["_batch"].startswith("batch0long") or src["qid"] in LONG_FIXES) and bool(q["answerable"]),
             "bodies": sorted({BODY[e["pdf"].split("/")[1]] for e in q["evidence"]}),
             "evidence": ev,
         }
@@ -202,6 +203,14 @@ def main():
     (code / "rag").mkdir(parents=True)
     for f in sorted(RAG.glob("*.py")) + [RAG / "run_model.sh"]:
         shutil.copy2(f, code / "rag" / f.name)
+    # released copy: the 20-page budget follows the question's long_evidence flag (falls back to the batch name)
+    cm = (code / "rag/common.py").read_text()
+    for old, new in [('return C.LONG_PAGE_BUDGET if q.get("batch") == C.LONG_BATCH else C.PAGE_BUDGET',
+                      'return C.LONG_PAGE_BUDGET if (q.get("long_evidence") or q.get("batch") == C.LONG_BATCH) else C.PAGE_BUDGET'),
+                     ('return C.LONG_VRAG_MAX_IMAGES if q.get("batch") == C.LONG_BATCH else C.VRAG_MAX_IMAGES',
+                      'return C.LONG_VRAG_MAX_IMAGES if (q.get("long_evidence") or q.get("batch") == C.LONG_BATCH) else C.VRAG_MAX_IMAGES')]:
+        assert old in cm; cm = cm.replace(old, new)
+    (code / "rag/common.py").write_text(cm)
     shutil.copytree(RAG / "vendor_hipporag2", code / "rag/vendor_hipporag2", ignore=shutil.ignore_patterns("__pycache__"))
     (code / "paper").mkdir()
     for f in ["stats_580.py", "tough_580.py", "fig_tough_580.py", "labels_added_items.csv", "labels_hard_items.csv", "indic_by_om.json"]:

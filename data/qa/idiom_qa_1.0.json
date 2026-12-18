@@ -1939,7 +1939,7 @@
   "info_need": "Factoid",
   "reasoning": "Enumerative",
   "scope": "Multi-document",
-  "long_evidence": false,
+  "long_evidence": true,
   "bodies": [
    "JU"
   ],

@@ -56,7 +56,7 @@ Fields:
 | `info_need` | Factoid, Descriptive or Procedural |
 | `reasoning` | Direct Lookup, Temporal, Enumerative, Inferential, Comparative, Conditional selection or Cross-reference (answerable items) |
 | `scope` | Single-document or Multi-document (answerable items) |
-| `long_evidence` | Gold evidence spans more than four pages (these items get a 20-page reading budget in the paper's runs) |
+| `long_evidence` | Gold evidence spans more than four pages; these items get a 20-page reading budget (and 20 VRAG-RL images) instead of 10 |
 | `bodies` | Issuing bodies of the evidence notices |
 | `evidence` | Gold notices with `pdf`, `issue_date`, gold `pages` and quoted `spans`. For unanswerable items these are related notices (`role: related`), not evidence. |
 

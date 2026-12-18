@@ -304,11 +304,11 @@ def sibling_pages(page):
 
 def page_budget(q):
     """Single-pass reader page budget for question q: C.LONG_PAGE_BUDGET in the long-evidence batch, else C.PAGE_BUDGET."""
-    return C.LONG_PAGE_BUDGET if q.get("batch") == C.LONG_BATCH else C.PAGE_BUDGET
+    return C.LONG_PAGE_BUDGET if (q.get("long_evidence") or q.get("batch") == C.LONG_BATCH) else C.PAGE_BUDGET
 
 
 def vrag_max_images(q):
-    return C.LONG_VRAG_MAX_IMAGES if q.get("batch") == C.LONG_BATCH else C.VRAG_MAX_IMAGES
+    return C.LONG_VRAG_MAX_IMAGES if (q.get("long_evidence") or q.get("batch") == C.LONG_BATCH) else C.VRAG_MAX_IMAGES
 
 
 def doc_groups(ranked_pids, by_pid, budget=None):
