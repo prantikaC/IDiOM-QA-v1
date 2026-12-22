@@ -64,11 +64,6 @@ Fields:
 | `bodies` | Issuing bodies of the evidence notices |
 | `evidence` | Gold notices with `pdf`, `issue_date`, gold `pages` and quoted `spans`. For unanswerable items these are related notices (`role: related`), not evidence. |
 
-Quoted spans are given for 548 of the 549 answerable items (all except BL-05, a corpus-level question about
-bilingual practice). Spans of the later-added questions and their translations were aligned automatically
-(gold-answer facts matched to sentences on the gold pages) and carry `"auto_aligned": true`; they may include some
-surrounding context. Span `start`/`end` are character offsets into the transcription in `data/documents/transcripts/`
-(for NQ-16's extra notice, into its OCR text, marked `"offsets_into": "ocr"`).
 
 ## Documents
 
@@ -99,9 +94,6 @@ maps each question to its evidence notices, pages and spans.
   references `closedbook_text`, `oracle_text` and `oracle_vision` (gold documents).
 - `results/retrieval/<run>.jsonl`: ranked pages of BM25, BGE-M3, ColQwen2.5, the ViDoRAG hybrid and HippoRAG 2.
 
-Note on B2-04: its `date_asked` was corrected from 2018-03-01 to 2018-04-02 after the runs, because its gold
-notice (`3631171_Circular-DPCs`) is dated 2018-03-28. The released answers and retrieval runs for B2-04 were produced
-with the old date, when the gold notice was filtered out, so they are not valid for this item.
 
 `python code/evaluate.py` (run from this folder) recomputes the paper's answering and retrieval tables from
 these files.
