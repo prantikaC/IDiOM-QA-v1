@@ -74,9 +74,6 @@ Fields:
 - `data/documents/summaries/`: one-paragraph summaries, where available.
 - `data/documents/ocr_pages.jsonl`: the Tesseract OCR text of every page, which the text-reading systems use.
 
-One extra notice, `CSIR-HRDG_Fellowship_09_12_2021`, is the gold evidence of NQ-16 and its two translations.
-It is not one of the 268 corpus notices (`in_corpus_268 = False`); those three questions were run with it
-added to the corpus.
 
 ## Relevance judgements
 
