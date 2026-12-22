@@ -25,6 +25,10 @@ notices). Opening `index.html` on its own shows no questions and no PDFs. To use
 The Transcription tab works without the PDFs. Use the arrow keys (or the prev/next buttons) to move between
 questions; "open ↗" opens the current PDF in a new tab.
 
+## Question maker tool
+
+![Question maker tool](docs/img/question_maker.png)
+
 ## The questions
 
 `data/qa/idiom_qa_1.0.json` (and `.csv`) holds **580 questions**:
