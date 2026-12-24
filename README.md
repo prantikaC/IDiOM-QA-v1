@@ -1,7 +1,7 @@
 # IDiOM-QA 1.0
 
-A benchmark for scope-sensitive question answering over institutional Web documents. The corpus has 269
-public notices (523 pages) from four Indian academic bodies: the University Grants Commission (UGC), the
+A benchmark for scope-sensitive question answering over institutional Web documents. The corpus has 268
+public notices (522 pages) from four Indian academic bodies: the University Grants Commission (UGC), the
 Council of Scientific and Industrial Research (CSIR), the Indian Association for the Cultivation of
 Science (IACS) and Jadavpur University (JU). Many notices are near-identical templates that differ only in
 the project, funding scheme or date, so an answer must come from the notice that applies to the question
